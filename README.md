@@ -30,12 +30,26 @@ Below, we've provided an outline for your response but feel free to modify it as
 
 ### Response
 
-[Replace with your explanation of the concept with an analogy]
+According to MDN, a function is “a reusable block of code designed to perform a particular task.” Functions allow programmers to organize code into logical, manageable pieces that can be executed whenever needed.
+
+You can think of a function like a kitchen appliance—for example, a blender. You put ingredients (inputs) into the blender, press a button (call the function), and it performs a job (the code runs) to give you a smoothie (the output or return value). You can reuse the blender as many times as you want with different ingredients, just like you can call the same function with different inputs.
 
 Check out this example:
 
 ```js
-// Add your example here
+// Arrow function that multiplies two numbers
+const multiply = (x, y) => {
+  return x * y;
+};
+
+// Function call
+console.log(multiply(4, 5)); // Output: 20
 ```
 
-[Replace with your explanation of the example and explanation of the syntax]
+	-   const addNumbers = (a, b) => { ... } defines an arrow function named addNumbers.
+	-	(a, b) are the parameters — placeholders for the values that will be passed in when the function is called.
+	-	The { ... } is the code block, which contains the instructions the function will execute.
+	-	Inside the block, the return statement sends back the result of a + b to wherever the function was called.
+	-	Finally, addNumbers(5, 3) calls (or invokes) the function, giving it the actual values 5 and 3 to process.
+
+So, just like pressing the “blend” button makes your smoothie, calling addNumbers(5, 3) makes your function run and produce a result!
